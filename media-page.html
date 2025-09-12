@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta
+			name="description"
+			content="Media page for showcasing various media content."
+		/>
+
+		<title>Media Page</title>
+	</head>
+	<body>
+		<header>
+			<h1>Media Page</h1>
+		</header>
+		
+		<main>
+			<section>
+				<h2>Images using <code>img</code> tag</h2>
+				<img
+					src="assets/images/event-loop-desktop.jpg"
+					alt="Event loop diagram in JavaScript."
+					title="How the JavaScript event loop works"
+					width="1000"
+					height="611"
+				/>
+				<img
+					src="assets/images/promises-desktop.jpg"
+					alt="JavaScript Promise states diagram: pending, fulfilled, rejected."
+					title="How JavaScript Promises work"
+					width="1000"
+					height="582"
+				/>
+			</section>
+
+			<section>
+				<h2>Image using <code>picture</code> tag</h2>
+				<picture>
+					<source
+						srcset="assets/images/event-loop-desktop.jpg"
+						media="(min-width: 1001px)"
+						type="image/jpeg"
+					/>
+					<source
+						srcset="assets/images/event-loop-mobile.jpg"
+						media="(max-width: 1000px)"
+						type="image/jpeg"
+					/>
+					<img
+						src="assets/images/event-loop-desktop.jpg"
+						alt="Event loop diagram in JavaScript."
+						title="How the JavaScript event loop works"
+					/>
+				</picture>
+			</section>
+
+			<section>
+				<h2>Video using <code>video</code> tag</h2>
+				<video controls width="600">
+					<source src="assets/videos/javascript.mp4" type="video/mp4" />
+					Your browser does not support the video tag.
+				</video>
+			</section>
+			<section>
+				<h2>Video using <code>iframe</code> tag</h2>
+				<iframe
+					width="560"
+					height="315"
+					src="https://www.youtube.com/embed/UB1O30fR-EE?si=s0kpr8yZk8idk72E"
+					title="YouTube video player"
+					frameborder="0"
+					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+					referrerpolicy="strict-origin-when-cross-origin"
+					allowfullscreen
+				></iframe>
+			</section>
+
+			<section>
+				<h2>Google Map</h2>
+				<iframe
+					src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3048.016955217822!2d44.51270231538964!3d40.18375817939462!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x406abce041753715%3A0x628045618b1c4e7!2s8%20Mesrop%20Mashtots%20Ave%2C%20Yerevan%2C%20Armenia!5e0!3m2!1sen!2sus!4v1678905600000!5m2!1sen!2sus"
+					width="600"
+					height="450"
+					style="border: 0"
+					allowfullscreen=""
+					loading="lazy"
+					referrerpolicy="no-referrer-when-downgrade"
+				></iframe>
+			</section>
+		</main>
+	</body>
+</html>
